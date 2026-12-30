@@ -1,10 +1,10 @@
 {
- "at": "2026-12-30T18:28:51.752Z",
+ "at": "2026-12-30T18:29:56.524Z",
  "log": [
   {
    "name": "vidyavana-short-jee-advanced-voice",
-   "azure": 429,
-   "msg": ""
+   "github": 201,
+   "bytes": 1354752
   }
  ]
 }
